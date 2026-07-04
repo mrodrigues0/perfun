@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Perfun — Contato</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+
+  <header class="site-header">
+    <form class="search-box" action="busca.html" method="get">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <input type="text" name="q" placeholder="Buscar...">
+    </form>
+
+    <a href="index.html" class="logo-pill"><span>PERFUN</span></a>
+
+    <div class="header-actions">
+      <a href="cadastro.html" class="account">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg>
+        CADASTRE-SE
+      </a>
+      <a href="carrinho.html" aria-label="Carrinho">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4h-2l-1 2v2h2l3.6 7.6-1.4 2.4c-.3.6.1 1.3.8 1.3h11v-2h-9.9l1-2h6.5c.4 0 .8-.2.9-.6l3-6.4-1.7-1-2.6 5.6h-6l-3.4-7.9z"/><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <nav class="main-nav">
+    <a href="index.html">Início</a>
+    <a href="sobre.html">Quem Somos</a>
+    <a href="produtos.html">Produtos</a>
+    <a href="busca.html">Buscar</a>
+    <a href="contato.html" aria-current="page">Contato</a>
+    <a href="cadastro.html">Cadastro</a>
+    <a href="carrinho.html">Carrinho</a>
+  </nav>
+
+  <h1 class="page-title">Fale com a Perfun</h1>
+
+  <section class="form-section">
+    <div class="form-panel">
+      <h2>Envie sua mensagem</h2>
+      <form class="form-grid">
+        <div class="field">
+          <label for="nome">Nome</label>
+          <input id="nome" type="text" placeholder="Seu nome completo">
+        </div>
+        <div class="field">
+          <label for="email">E-mail</label>
+          <input id="email" type="email" placeholder="voce@email.com">
+        </div>
+        <div class="field full">
+          <label for="assunto">Assunto</label>
+          <select id="assunto">
+            <option>Dúvida sobre pedido</option>
+            <option>Trocas e devoluções</option>
+            <option>Parcerias</option>
+            <option>Outro</option>
+          </select>
+        </div>
+        <div class="field full">
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" placeholder="Como podemos ajudar?"></textarea>
+        </div>
+        <div class="field full">
+          <button type="submit" class="btn-gold">ENVIAR MENSAGEM</button>
+        </div>
+      </form>
+    </div>
+
+    <div class="info-panel">
+      <div class="info-card">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.4 2.1L8 9.9a16 16 0 0 0 6 6l1.4-1.4a2 2 0 0 1 2.1-.4c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.8 2Z"/></svg>
+        <div>
+          <h3>Telefone</h3>
+          <p>(31) 4002-8922<br>Seg. a sáb., 9h às 18h</p>
+        </div>
+      </div>
+      <div class="info-card">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 6 10-6"/></svg>
+        <div>
+          <h3>E-mail</h3>
+          <p>contato@perfun.com.br</p>
+        </div>
+      </div>
+      <div class="info-card">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+        <div>
+          <h3>Endereço</h3>
+          <p>Belo Horizonte — MG, Brasil</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">© 2026 Perfun — Todos os direitos reservados.</footer>
+</div>
+</body>
+</html>
